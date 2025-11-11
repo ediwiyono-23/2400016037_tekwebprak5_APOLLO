@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>APOLLO - Learn, Build, & Showcase All in One Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'apollo-blue-dark': '#003366', 
+              'apollo-blue-light': '#007ACC', 
+              'apollo-orange': '#FF6600', 
+              'apollo-bg': '#F4F7FF', 
+              'apollo-card-bg': '#FFFFFF', 
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .text-apollo-gradient {
+        background-image: linear-gradient(to right, #007ACC, #003366);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .feature-icon-bg-1 { background-color: #E6F0FF; } 
+      .feature-icon-bg-2 { background-color: #E0FFF7; } 
+      .feature-icon-bg-3 { background-color: #FFE6E6; } 
+    </style>
+  </head>
+
+  <body class="text-gray-800">
+    <header class="bg-white border-b">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+        <a href="#" class="text-2xl font-extrabold flex items-center">
+          <span class="text-apollo-gradient">APOLLO</span>
+        </a>
+        <nav class="hidden md:flex space-x-6 items-center">
+          <a href="#" class="text-gray-600 hover:text-apollo-blue-light transition">Home</a>
+          <a href="#" class="text-gray-600 hover:text-apollo-blue-light transition">Features</a>
+          <a href="#" class="text-gray-600 hover:text-apollo-blue-light transition">Sign In</a>
+          <a href="#" class="bg-apollo-blue-light text-white px-4 py-2 rounded-lg font-semibold hover:bg-apollo-blue-dark transition">Sign Up</a>
+        </nav>
+        <button class="md:hidden text-gray-600">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="py-16 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-10">
+          <div class="md:w-1/2">
+            <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight mb-6">
+              <span class="text-apollo-blue-dark">LEARN, BUILD, & SHOWCASE</span> <br />
+              <span class="text-apollo-blue-light">ALL IN ONE PLATFORM</span>
+            </h1>
+            <p class="text-gray-600 text-lg mb-8 max-w-lg">
+              APOLLO is the Advanced Programming and Online Learning Laboratory that combines LMS, Project Management, and Portfolio in a seamless ecosystem. Learn new skills, collaborate on real projects, and showcase your achievements—all within one integrated platform.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a href="#" class="bg-apollo-blue-light text-white px-8 py-3 rounded-lg font-bold shadow-lg hover:bg-apollo-blue-dark transition duration-300 text-center">Get Started for Free</a>
+              <a href="#" class="text-apollo-blue-light border-2 border-apollo-blue-light px-8 py-3 rounded-lg font-bold hover:bg-apollo-blue-light/10 transition duration-300 text-center">Explore Features</a>
+            </div>
+          </div>
+          <div class="md:w-1/2 flex justify-center">
+            <img src="apollo.png" alt="Ilustrasi roket APOLLO" class="max-w-full h-auto" />
+          </div>
+        </div>
+      </section>
+
+      <section class="py-16 px-4 sm:px-6 lg:px-8 bg-apollo-bg">
+        <div class="max-w-7xl mx-auto text-center">
+          <h2 class="text-3xl font-bold mb-12">What You'll Get With Apollo</h2>
+          <div class="grid md:grid-cols-3 gap-8">
+            
+            <div class="bg-apollo-card-bg p-8 rounded-xl shadow-lg border border-apollo-blue-light/10 transform hover:scale-[1.02] transition duration-300">
+              <div class="inline-flex feature-icon-bg-1 p-4 rounded-xl mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-apollo-blue-light" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 0110 17a18.022 18.022 0 01-10-2.5m10 2.5a2 2 0 11-4 0 2 2 0 014 0zm-4 0h12a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2z"/></svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3 text-apollo-blue-dark">Learning Management System</h3>
+              <p class="text-gray-600 text-sm leading-relaxed">Master programming skills with structured modules, interactive lessons, quizzes, and coding challenges. Learn by doing, track your progress, and stay on the path to becoming job-ready.</p>
+            </div>
+
+            <div class="bg-apollo-card-bg p-8 rounded-xl shadow-lg border border-apollo-blue-light/10 transform hover:scale-[1.02] transition duration-300">
+              <div class="inline-flex feature-icon-bg-2 p-4 rounded-xl mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-teal-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3M9 14h.01M9 18h.01"/></svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3 text-apollo-blue-dark">Project Management</h3>
+              <p class="text-gray-600 text-sm leading-relaxed">Turn your knowledge into real experience. Collaborate with teammates, manage tasks, and track progress — just like working on real-world projects.</p>
+            </div>
+
+            <div class="bg-apollo-card-bg p-8 rounded-xl shadow-lg border border-apollo-blue-light/10 transform hover:scale-[1.02] transition duration-300">
+              <div class="inline-flex feature-icon-bg-3 p-4 rounded-xl mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 19v-2a2 2 0 012-2h10a2 2 0 012 2v2m-14 0h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3 text-apollo-blue-dark">Portfolio Management</h3>
+              <p class="text-gray-600 text-sm leading-relaxed">Showcase your best work in one place. Every project you build in Apollo can be instantly added to your portfolio to share with recruiters, peers, and the world.</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="py-20 px-4 sm:px-6 lg:px-8 bg-apollo-bg">
+        <div class="max-w-4xl mx-auto text-center p-10 bg-white rounded-2xl shadow-xl border border-apollo-blue-light/20">
+          <div class="flex justify-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 text-apollo-blue-light" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.5 6L10 10.5M10 10.5L6.5 6M10 10.5V18M10 10.5h1.5M10 10.5h-1.5M12 2a2 2 0 012 2v2a2 2 0 01-4 0V4a2 2 0 012-2zm-3 8a3 3 0 11-6 0 3 3 0 016 0zm9 0a3 3 0 11-6 0 3 3 0 016 0zM12 22a1 1 0 001-1v-2a1 1 0 00-2 0v2a1 1 0 001 1z"/></svg>
+          </div>
+          <h2 class="text-3xl font-bold mb-4 text-apollo-blue-dark">Ready to Launch Your Journey?</h2>
+          <p class="text-gray-600 mb-8 max-w-lg mx-auto">
+            Join Apollo today and experience the all-in-one ecosystem to learn programming, build real projects, and showcase your portfolio.
+          </p>
+          <a href="#" class="bg-apollo-blue-light text-white px-10 py-4 rounded-lg font-bold text-lg shadow-xl hover:bg-apollo-blue-dark transition duration-300">Get Started Free</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-apollo-blue-dark text-gray-300 py-12 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 pb-8">
+          
+          <div class="col-span-2 md:col-span-2">
+            <h3 class="text-2xl font-extrabold mb-4 text-white">APOLLO</h3>
+            <p class="mb-4 text-sm">Advanced Programming and Online Learning Laboratory</p>
+            <ul class="space-y-2 text-sm">
+              <li class="flex items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.517 4.55a1 1 0 01-.272 1.027l-2.012 2.012a11.042 11.042 0 005.516 5.516l2.012-2.012a1 1 0 011.027-.272l4.55 1.517a1 1 0 01.684.948V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                +62 1234 5678 9101
+              </li>
+              <li class="flex items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-1 12H4a2 2 0 01-2-2V6a2 2 0 012-2h16a2 2 0 012 2v12a2 2 0 01-2 2z"/></svg>
+                apollo@apollo.com
+              </li>
+              <li class="flex items-start">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9A1.998 1.998 0 0110 21.002V21M17.657 16.657A8 8 0 103.05 3.05a8 8 0 0014.607 13.607z"/></svg>
+                Kampus 4 Universitas Ahmad Dahlan
+              </li>
+            </ul>
+          </div>
+          
+          <div>
+            <h4 class="font-semibold mb-3 text-white">Quick Links</h4>
+            <ul class="space-y-2 text-sm">
+              <li><a href="#" class="hover:text-apollo-blue-light transition">Home</a></li>
+              <li><a href="#" class="hover:text-apollo-blue-light transition">Features</a></li>
+              <li><a href="#" class="hover:text-apollo-blue-light transition">How it works</a></li>
+            </ul>
+          </div>
+          
+          <div>
+            <h4 class="font-semibold mb-3 text-white">Resources</h4>
+            <ul class="space-y-2 text-sm">
+              <li><a href="#" class="hover:text-apollo-blue-light transition">Support</a></li>
+              <li><a href="#" class="hover:text-apollo-blue-light transition">Privacy policy</a></li>
+              <li><a href="#" class="hover:text-apollo-blue-light transition">Terms of use</a></li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="border-t border-gray-700 mt-6 pt-6 text-center text-sm">
+          <p>&copy; 2025 APOLLO - All rights reserved</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
